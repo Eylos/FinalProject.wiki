@@ -1,0 +1,1 @@
+Welcome to the Corontorak Wiki! This is the knowledge base for the game! 
